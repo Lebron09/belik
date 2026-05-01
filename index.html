@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Главная</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Outfit:wght@300;400&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <main class="page">
+    <section class="hero" aria-label="Главное изображение">
+      <div class="hero__frame">
+        <div class="hero__glow" aria-hidden="true"></div>
+        <div class="hero__shimmer" aria-hidden="true"></div>
+        <picture>
+          <img
+            class="hero__img"
+            src="img/photo_2026-05-01 22.18.37.jpeg"
+            alt=""
+            width="1200"
+            height="800"
+            loading="eager"
+            decoding="async"
+          />
+        </picture>
+        <div class="hero__sparkles" id="sparkles" aria-hidden="true"></div>
+      </div>
+      <header class="header header--overlay">
+        <p class="header__eyebrow">Добро пожаловать</p>
+        <h1 class="header__title">Проведи вверх</h1>
+      </header>
+    </section>
+
+    <!-- Второй экран: Космос -->
+    <section class="space" aria-label="Космос">
+      <div class="space__bg">
+        <div class="space__stars space__stars--1"></div>
+        <div class="space__stars space__stars--2"></div>
+        <div class="space__stars space__stars--3"></div>
+      </div>
+
+      <header class="space__top">
+        <p class="space__typewriter" id="space-typewriter">
+          <span id="typewriter-out"></span><span class="space__caret" id="typewriter-caret" aria-hidden="true"></span>
+        </p>
+      </header>
+
+      <div class="space__main">
+        <button type="button" class="space__heart-btn" id="heart-btn" aria-label="Открыть послание из сердца">
+          <span class="space__heart" aria-hidden="true">
+            <svg viewBox="0 0 32 29.6" width="160" height="160">
+              <path d="M23.6,0c-3.4,0-6.3,2.7-7.6,5.6C14.7,2.7,11.8,0,8.4,0C3.8,0,0,3.8,0,8.4c0,9.4,9.5,11.9,16,21.2
+              c6.1-9.3,16-12.1,16-21.2C32,3.8,28.2,0,23.6,0z" fill="#ff1a1a"/>
+            </svg>
+          </span>
+        </button>
+      </div>
+
+      <footer class="space__footer">
+        <p class="space__cta">Всегда разное</p>
+      </footer>
+    </section>
+  </main>
+
+  <div class="heart-sheet" id="heart-sheet" hidden>
+    <div class="heart-sheet__backdrop" id="heart-sheet-backdrop"></div>
+    <div class="heart-sheet__panel" role="dialog" aria-modal="true" aria-labelledby="heart-sheet-title">
+      <h2 class="heart-sheet__title" id="heart-sheet-title"></h2>
+      <p class="heart-sheet__text" id="heart-sheet-text"></p>
+      <div class="heart-sheet__media" id="heart-sheet-media"></div>
+      <button type="button" class="heart-sheet__close" id="heart-sheet-close">Закрыть</button>
+    </div>
+  </div>
+  <script src="js/heart-reveals.js"></script>
+  <script src="js/sparkles.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
