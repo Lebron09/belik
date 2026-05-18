@@ -46,16 +46,20 @@
         <p class="space__typewriter" id="space-typewriter">
           <span id="typewriter-out"></span><span class="space__caret" id="typewriter-caret" aria-hidden="true"></span>
         </p>
+        <p class="space__hint" id="space-hint" hidden>Нажимай на него</p>
+        <p class="space__hint-sub" id="space-hint-sub" hidden>обязательно до конца</p>
       </header>
 
-      <div class="space__main">
+      <div class="space__main" id="space-main">
+        <div class="space__fireworks" id="heart-fireworks" aria-hidden="true"></div>
         <button type="button" class="space__heart-btn" id="heart-btn" aria-label="Открыть послание из сердца">
-          <span class="space__heart" aria-hidden="true">
+          <span class="space__heart" id="heart-visual" aria-hidden="true">
             <svg viewBox="0 0 32 29.6" width="160" height="160">
               <path d="M23.6,0c-3.4,0-6.3,2.7-7.6,5.6C14.7,2.7,11.8,0,8.4,0C3.8,0,0,3.8,0,8.4c0,9.4,9.5,11.9,16,21.2
               c6.1-9.3,16-12.1,16-21.2C32,3.8,28.2,0,23.6,0z" fill="#ff1a1a"/>
             </svg>
           </span>
+          <span class="space__heart-shards" id="heart-shards" hidden aria-hidden="true"></span>
         </button>
       </div>
 
@@ -64,6 +68,44 @@
       </footer>
     </section>
   </main>
+
+  <div class="heart-finale" id="heart-finale" hidden>
+    <div class="heart-finale__backdrop" id="heart-finale-backdrop"></div>
+    <div
+      class="heart-finale__panel"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="heart-finale-heading"
+    >
+      <div class="heart-finale__media">
+        <video
+          class="heart-finale__video"
+          id="heart-finale-video"
+          src="img/videoplayback.mp4"
+          controls
+          playsinline
+          preload="metadata"
+        ></video>
+      </div>
+      <div class="heart-finale__body" id="heart-finale-heading">
+        <p class="heart-finale__line heart-finale__line--lead">я тебя очень сильно люблю.</p>
+        <p class="heart-finale__line">
+          Потерять тебя была самой большой ошибкой в моей жизни, очень хочу если есть хоть 1% веры у
+          тебя в нас, доказать тебе все
+        </p>
+        <p class="heart-finale__line heart-finale__line--invite">Если ты готова выслушать:</p>
+        <p class="heart-finale__line heart-finale__line--place">ресторан лебяжий — 20 мая 20:00</p>
+      </div>
+      <div class="heart-finale__actions">
+        <button type="button" class="heart-finale__btn heart-finale__btn--yes" id="heart-finale-yes">
+          Да
+        </button>
+        <button type="button" class="heart-finale__btn heart-finale__btn--no" id="heart-finale-no">
+          Нет
+        </button>
+      </div>
+    </div>
+  </div>
 
   <div class="heart-sheet" id="heart-sheet" hidden>
     <div class="heart-sheet__backdrop" id="heart-sheet-backdrop"></div>

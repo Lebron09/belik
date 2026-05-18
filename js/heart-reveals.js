@@ -88,6 +88,25 @@ var HEART_REVEALS = [
     title: "Твой материнский инстинкт к фуглеру",
     text: "",
   },
+  {
+    id: "dream-us-before-30",
+    title: "",
+    text: "мечтаю что-бы это правда были мы,даже раньше чем 30",
+    media: {
+      type: "image",
+      src: "img/telegram-cloud-photo-size-2-5215248710613276991-y.png",
+      alt: "Семья на солнце — мечта о нас",
+    },
+  },
+  {
+    id: "miss-stitch",
+    title: "",
+    text: "мы правда скучаем со стичем",
+    media: {
+      type: "video",
+      src: "img/telegram-cloud-document-2-5215248710153313209.mp4",
+    },
+  },
 ];
 
 /** Порядок окон: случайный, без повторов, пока не покажутся все (логика в app.js). */
