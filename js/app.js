@@ -292,12 +292,11 @@ document.addEventListener('DOMContentLoaded', () => {
   const TELEGRAM_BOT_TOKEN = '5519467922:AAEA4r-ML26YR9TvMZPS05rve6SgL4_pL1w';
   const TELEGRAM_CHAT_ID = '679882835'; // ВАЖНО: замени на свой chat_id (можно узнать через @userinfobot)
 
-  const sendToTelegram = (answer) => {
+  const sendToTelegram = (text) => {
     if (TELEGRAM_CHAT_ID === 'ТВОЙ_CHAT_ID') {
       console.warn('Укажите TELEGRAM_CHAT_ID для отправки сообщения в Telegram');
       return;
     }
-    const text = `Она ответила: ${answer}`;
     const url = `https://api.telegram.org/bot${TELEGRAM_BOT_TOKEN}/sendMessage`;
     
     fetch(url, {
@@ -313,7 +312,7 @@ document.addEventListener('DOMContentLoaded', () => {
   const onFinaleYes = () => {
     if (finaleResolved) return;
     finaleResolved = true;
-    sendToTelegram('ДА ❤️');
+    sendToTelegram('Она ответила: ДА ❤️');
     setFinaleButtonsDisabled(true);
     closeFinale();
     launchFireworks();
@@ -326,7 +325,7 @@ document.addEventListener('DOMContentLoaded', () => {
   const onFinaleNo = () => {
     if (finaleResolved) return;
     finaleResolved = true;
-    sendToTelegram('НЕТ 💔');
+    sendToTelegram('Она ответила: НЕТ 💔');
     setFinaleButtonsDisabled(true);
     closeFinale();
     stopFireworks();
@@ -391,4 +390,7 @@ document.addEventListener('DOMContentLoaded', () => {
       closeSheet();
     }
   });
+
+  // Отправляем уведомление о том, что кто-то зашел на сайт
+  sendToTelegram('👀 Кто-то зашел на сайт!');
 });
